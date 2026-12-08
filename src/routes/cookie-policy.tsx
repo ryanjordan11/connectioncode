@@ -7,7 +7,8 @@ export const Route = createFileRoute("/cookie-policy")({
       { title: "Cookie Policy — connectioncode.xyz" },
       {
         name: "description",
-        content: "Cookie Policy for the connectioncode.xyz API Gateway at https://connectioncode.xyz.",
+        content:
+          "Cookie Policy for the connectioncode.xyz API Gateway at https://connectioncode.xyz.",
       },
     ],
   }),
@@ -43,8 +44,8 @@ function CookiePolicyPage() {
       <section style={section}>
         <h2 style={h2}>1. Introduction</h2>
         <p style={p}>
-          This Cookie Policy explains how 000 Labs (&quot;we&quot;, &quot;us&quot;, &quot;our&quot; or
-          the &quot;Provider&quot;) uses cookies and similar technologies when you visit or use
+          This Cookie Policy explains how 000 Labs (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;
+          or the &quot;Provider&quot;) uses cookies and similar technologies when you visit or use
           https://connectioncode.xyz and its associated services (the &quot;Platform&quot;).
         </p>
         <p style={p}>
@@ -55,7 +56,9 @@ function CookiePolicyPage() {
 
       <section style={section}>
         <h2 style={h2}>2. What Are Cookies?</h2>
-        <p style={p}>Cookies are small text files stored on your device when you visit a website.</p>
+        <p style={p}>
+          Cookies are small text files stored on your device when you visit a website.
+        </p>
         <p style={p}>
           They help websites remember information about your visit, maintain authenticated sessions,
           improve functionality and understand how visitors interact with services.
@@ -88,9 +91,7 @@ function CookiePolicyPage() {
         </p>
 
         <h3 style={h3}>3.2 Functional Cookies</h3>
-        <p style={p}>
-          Functional cookies may be used to remember user preferences and settings.
-        </p>
+        <p style={p}>Functional cookies may be used to remember user preferences and settings.</p>
         <p style={p}>They may support:</p>
         <ul style={ul}>
           <li style={li}>User interface preferences.</li>
@@ -113,7 +114,8 @@ function CookiePolicyPage() {
           <li style={li}>General usage trends.</li>
         </ul>
         <p style={p}>
-          Analytics information may be processed by third-party analytics providers where applicable.
+          Analytics information may be processed by third-party analytics providers where
+          applicable.
         </p>
 
         <h3 style={h3}>3.4 Third-Party Cookies</h3>
@@ -122,8 +124,8 @@ function CookiePolicyPage() {
           technologies.
         </p>
         <p style={p}>
-          These may include payment providers, authentication services, analytics providers and other
-          integrated services.
+          These may include payment providers, authentication services, analytics providers and
+          other integrated services.
         </p>
         <p style={p}>
           For example, Stripe may use cookies and similar technologies when processing payments or
@@ -173,9 +175,7 @@ function CookiePolicyPage() {
 
       <section style={section}>
         <h2 style={h2}>6. Cookie Retention</h2>
-        <p style={p}>
-          Cookies may be stored for different periods depending on their purpose.
-        </p>
+        <p style={p}>Cookies may be stored for different periods depending on their purpose.</p>
         <p style={p}>Session cookies generally expire when you close your browser.</p>
         <p style={p}>
           Persistent cookies may remain on your device until their expiration date or until you

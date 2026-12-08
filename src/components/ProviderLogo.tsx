@@ -81,7 +81,11 @@ const INVERT_LOGOS = new Set([
 ]);
 
 export const providerKey = (name: string) =>
-  name.trim().toLowerCase().replace(/[._-]+/g, " ").replace(/\s+/g, " ");
+  name
+    .trim()
+    .toLowerCase()
+    .replace(/[._-]+/g, " ")
+    .replace(/\s+/g, " ");
 
 export function needsLogoInvert(name: string) {
   return INVERT_LOGOS.has(providerKey(name));

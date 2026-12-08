@@ -31,16 +31,16 @@ Open the local URL printed by Vite. Configure the environment and database befor
 
 Set these variables in your local environment or an appropriate local environment file. Use values from your own services, and never commit secrets. The repository has a tracked `.env` file: avoid placing private credentials in it.
 
-| Variable | Purpose |
-| --- | --- |
-| `VITE_SUPABASE_URL` | Supabase URL used by the browser. |
-| `VITE_SUPABASE_PUBLISHABLE_KEY` | Supabase publishable key used by the browser. |
-| `SUPABASE_URL` | Supabase URL used by server-side code. |
-| `SUPABASE_PUBLISHABLE_KEY` | Publishable key used by server-side authentication and catalog access. |
-| `SUPABASE_SERVICE_ROLE_KEY` | Server-only service-role key for privileged gateway and billing operations. |
-| `STRIPE_SECRET_KEY` | Server-only Stripe key for checkout. |
-| `STRIPE_WEBHOOK_SECRET` | Server-only signing secret for the billing webhook. |
-| `AIHUBMIX_ACCESS_KEY` | Server-only credential for AI Hub Mix management calls. |
+| Variable                        | Purpose                                                                     |
+| ------------------------------- | --------------------------------------------------------------------------- |
+| `VITE_SUPABASE_URL`             | Supabase URL used by the browser.                                           |
+| `VITE_SUPABASE_PUBLISHABLE_KEY` | Supabase publishable key used by the browser.                               |
+| `SUPABASE_URL`                  | Supabase URL used by server-side code.                                      |
+| `SUPABASE_PUBLISHABLE_KEY`      | Publishable key used by server-side authentication and catalog access.      |
+| `SUPABASE_SERVICE_ROLE_KEY`     | Server-only service-role key for privileged gateway and billing operations. |
+| `STRIPE_SECRET_KEY`             | Server-only Stripe key for checkout.                                        |
+| `STRIPE_WEBHOOK_SECRET`         | Server-only signing secret for the billing webhook.                         |
+| `AIHUBMIX_ACCESS_KEY`           | Server-only credential for AI Hub Mix management calls.                     |
 
 Only the `VITE_` variables above are intended for the browser. Keep service-role and integration secrets on the server. Configure the Supabase schema, functions, roles and policies for the target project; the app depends on database functions and row-level security. For wallet top-ups, configure Stripe to send events to `/api/billing/webhook`; the handler processes `checkout.session.completed` and `payment_intent.succeeded` events.
 

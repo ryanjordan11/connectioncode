@@ -15,7 +15,10 @@ export const Route = createFileRoute("/auth")({
       { title: "Sign in — connectioncode.xyz" },
       { name: "description", content: "Sign in to manage your connectioncode.xyz AI gateway." },
       { property: "og:title", content: "Sign in — connectioncode.xyz" },
-      { property: "og:description", content: "Sign in to manage your connectioncode.xyz AI gateway." },
+      {
+        property: "og:description",
+        content: "Sign in to manage your connectioncode.xyz AI gateway.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -47,7 +50,10 @@ function AuthPage() {
             options: { emailRedirectTo: SITE_URL + "/dashboard" },
           });
     setBusy(false);
-    if (error) { toast.error(error.message); return; }
+    if (error) {
+      toast.error(error.message);
+      return;
+    }
     if (mode === "up" && !data.session) toast.success("Check your email to confirm your account.");
   }
 
@@ -59,17 +65,33 @@ function AuthPage() {
         <form onSubmit={submit} className="space-y-4">
           <div className="space-y-2">
             <Label htmlFor="email">Email</Label>
-            <Input id="email" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} />
+            <Input
+              id="email"
+              type="email"
+              required
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+            />
           </div>
           <div className="space-y-2">
             <Label htmlFor="pw">Password</Label>
-            <Input id="pw" type="password" required minLength={6} value={password} onChange={(e) => setPassword(e.target.value)} />
+            <Input
+              id="pw"
+              type="password"
+              required
+              minLength={6}
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+            />
           </div>
           <Button className="w-full" disabled={busy}>
             {mode === "in" ? "Sign in" : "Sign up"}
           </Button>
         </form>
-        <button className="w-full text-sm text-muted-foreground hover:text-foreground" onClick={() => setMode(mode === "in" ? "up" : "in")}>
+        <button
+          className="w-full text-sm text-muted-foreground hover:text-foreground"
+          onClick={() => setMode(mode === "in" ? "up" : "in")}
+        >
           {mode === "in" ? "No account? Sign up" : "Have an account? Sign in"}
         </button>
       </div>

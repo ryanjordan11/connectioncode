@@ -15,8 +15,8 @@ function AboutPage() {
   return (
     <SimpleStaticPage title="About">
       <p>
-        connectioncode.xyz is an AI gateway. One API, one credit balance, and access to 1,000+ models across
-        chat, coding, image, video, and audio.
+        connectioncode.xyz is an AI gateway. One API, one credit balance, and access to 1,000+
+        models across chat, coding, image, video, and audio.
       </p>
       <p style={{ marginTop: 16 }}>
         This page is a placeholder. More about the company will go here.

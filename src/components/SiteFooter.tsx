@@ -96,7 +96,12 @@ export function SiteFooter() {
       >
         <div className="tools-grid">
           <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
-            <Link className="brand" to="/" aria-label="connectioncode.xyz home" style={{ position: "static", transform: "none" }}>
+            <Link
+              className="brand"
+              to="/"
+              aria-label="connectioncode.xyz home"
+              style={{ position: "static", transform: "none" }}
+            >
               <span>connectioncode.xyz</span>
             </Link>
             <p style={{ color: "var(--sub)" }}>One API, one balance, 1,000+ models.</p>

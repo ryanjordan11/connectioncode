@@ -7,7 +7,8 @@ export const Route = createFileRoute("/data-policy")({
       { title: "Data Policy — connectioncode.xyz" },
       {
         name: "description",
-        content: "Data Policy for the connectioncode.xyz API Gateway at https://connectioncode.xyz.",
+        content:
+          "Data Policy for the connectioncode.xyz API Gateway at https://connectioncode.xyz.",
       },
     ],
   }),
@@ -95,7 +96,8 @@ function DataPolicyPage() {
       <section style={section}>
         <h2 style={h2}>5. Data Storage and Retention</h2>
         <p style={p}>
-          The Platform may process and retain information necessary for service operation, including:
+          The Platform may process and retain information necessary for service operation,
+          including:
         </p>
         <ul style={ul}>
           <li style={li}>API request metadata.</li>
@@ -170,9 +172,7 @@ function DataPolicyPage() {
           <li style={li}>
             Ensuring you have the legal right to submit information through the Platform.
           </li>
-          <li style={li}>
-            Obtaining necessary permissions for personal or confidential data.
-          </li>
+          <li style={li}>Obtaining necessary permissions for personal or confidential data.</li>
           <li style={li}>Complying with applicable privacy and data protection laws.</li>
           <li style={li}>Reviewing third-party provider policies.</li>
           <li style={li}>
@@ -198,8 +198,8 @@ function DataPolicyPage() {
           retention requirements.
         </p>
         <p style={p}>
-          Information held independently by third-party model providers must be addressed under their
-          respective deletion procedures and policies.
+          Information held independently by third-party model providers must be addressed under
+          their respective deletion procedures and policies.
         </p>
       </section>
 
@@ -209,9 +209,7 @@ function DataPolicyPage() {
           Information may be processed in countries where the Provider, infrastructure providers or
           selected AI model providers operate.
         </p>
-        <p style={p}>
-          Different jurisdictions may have different data protection requirements.
-        </p>
+        <p style={p}>Different jurisdictions may have different data protection requirements.</p>
         <p style={p}>
           Where applicable, reasonable safeguards will be applied to international data transfers.
         </p>

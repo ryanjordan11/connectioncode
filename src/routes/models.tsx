@@ -99,7 +99,8 @@ export const Route = createFileRoute("/models")({
       { property: "og:title", content: "Models — connectioncode.xyz" },
       {
         property: "og:description",
-        content: "Every model on connectioncode.xyz with context windows and pricing per million tokens.",
+        content:
+          "Every model on connectioncode.xyz with context windows and pricing per million tokens.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

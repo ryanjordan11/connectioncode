@@ -17,12 +17,19 @@ describe("public URL consumers", () => {
   });
 
   it("keeps checkout success and cancellation redirects on the canonical site", () => {
-    const source = readFileSync(resolve(process.cwd(), "src/routes/api/billing.checkout.ts"), "utf8");
+    const source = readFileSync(
+      resolve(process.cwd(), "src/routes/api/billing.checkout.ts"),
+      "utf8",
+    );
     expect(source).toContain('import { SITE_URL } from "@/lib/origin"');
     expect(source).toContain('name: "connectioncode.xyz credits"');
-    expect(source).toContain('success_url: `${SITE_URL}/credits?checkout=success`');
-    expect(source).toContain('cancel_url: `${SITE_URL}/credits?checkout=cancel`');
-    expect(new URL("/credits?checkout=success", SITE_URL).href).toBe("https://connectioncode.xyz/credits?checkout=success");
-    expect(new URL("/credits?checkout=cancel", SITE_URL).href).toBe("https://connectioncode.xyz/credits?checkout=cancel");
+    expect(source).toContain("success_url: `${SITE_URL}/credits?checkout=success`");
+    expect(source).toContain("cancel_url: `${SITE_URL}/credits?checkout=cancel`");
+    expect(new URL("/credits?checkout=success", SITE_URL).href).toBe(
+      "https://connectioncode.xyz/credits?checkout=success",
+    );
+    expect(new URL("/credits?checkout=cancel", SITE_URL).href).toBe(
+      "https://connectioncode.xyz/credits?checkout=cancel",
+    );
   });
 });

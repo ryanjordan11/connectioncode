@@ -21,7 +21,9 @@ function ContactPage() {
         </a>
         .
       </p>
-      <p style={{ marginTop: 16 }}>This page is a placeholder. A full contact form can go here later.</p>
+      <p style={{ marginTop: 16 }}>
+        This page is a placeholder. A full contact form can go here later.
+      </p>
     </SimpleStaticPage>
   );
 }

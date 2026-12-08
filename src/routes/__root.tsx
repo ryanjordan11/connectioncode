@@ -80,10 +80,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "connectioncode.xyz — AI Gateway" },
-      { name: "description", content: "OpenAI-compatible AI gateway with routing, agents, keys and usage tracking." },
+      {
+        name: "description",
+        content: "OpenAI-compatible AI gateway with routing, agents, keys and usage tracking.",
+      },
       { name: "author", content: "connectioncode.xyz" },
       { property: "og:title", content: "connectioncode.xyz — AI Gateway" },
-      { property: "og:description", content: "OpenAI-compatible AI gateway with routing, agents, keys and usage tracking." },
+      {
+        property: "og:description",
+        content: "OpenAI-compatible AI gateway with routing, agents, keys and usage tracking.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
