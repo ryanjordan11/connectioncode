@@ -92,16 +92,7 @@ export function TestimonialsSection() {
       className="relative overflow-hidden py-28 text-white"
       aria-labelledby="testimonials-title"
     >
-      <video
-        className="pointer-events-none absolute inset-0 h-full w-full object-cover"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="metadata"
-        aria-hidden="true"
-        src="/000labs-hero.mp4"
-      />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,#18241b,#000)]" aria-hidden="true" />
       <div className="absolute inset-0 bg-black/80" aria-hidden="true" />
 
       <div className="relative z-10 mx-auto max-w-5xl px-6">
@@ -113,7 +104,7 @@ export function TestimonialsSection() {
             What builders say
           </h2>
           <p className="text-center text-muted-foreground text-sm">
-            Teams using 000 Labs to ship with one gateway and one balance.
+            Teams using connectioncode.xyz to ship with one gateway and one balance.
           </p>
         </div>
 

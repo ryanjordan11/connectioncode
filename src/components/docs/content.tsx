@@ -2,7 +2,7 @@ import type { ComponentType, ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Clock, KeyRound, Link2 } from "lucide-react";
 import { CodeBlock, CodeTabs } from "@/components/CodeTabs";
-import { useApiBase } from "@/lib/origin";
+import { API_BASE_URL, useApiBase } from "@/lib/origin";
 import type { ConsoleSpec } from "./CodeConsole";
 
 const M = "openai/gpt-4o-mini";
@@ -193,7 +193,7 @@ function Quickstart() {
             : <a key={c.title} href={c.to} className={cls}>{inner}</a>;
         })}
       </div>
-      <P>000 Labs is a drop-in replacement for the OpenAI API with access to every model in the <Link to="/models" className="text-brand hover:underline">catalog</Link>. If your code already uses an OpenAI SDK, change two values — the base URL and the API key.</P>
+      <P>connectioncode.xyz is a drop-in replacement for the OpenAI API with access to every model in the <Link to="/models" className="text-brand hover:underline">catalog</Link>. If your code already uses an OpenAI SDK, change two values — the base URL and the API key.</P>
       <H2 id="setup">Setup</H2>
       <Ol items={[
         <><Link to="/auth" className="text-brand hover:underline">Create an account</Link> and open <b className="text-foreground">API Keys</b> in your dashboard. Keys start with <C>sk-000-</C> and are shown once.</>,
@@ -206,7 +206,7 @@ function Quickstart() {
         [<DocLink slug="parameters">Parameters & Schema</DocLink>, "Every request field, type and default."],
         [<DocLink slug="streaming">Streaming</DocLink>, "Render tokens as they arrive."],
         [<DocLink slug="errors">Errors</DocLink>, "Status codes and how to retry."],
-        [<DocLink slug="cursor">Cursor</DocLink>, "Use 000 Labs models in your editor."],
+        [<DocLink slug="cursor">Cursor</DocLink>, "Use connectioncode.xyz models in your editor."],
       ]} />
     </>
   );
@@ -222,8 +222,8 @@ function Authentication() {
       <P>Authenticate every request with your API key as a bearer token in the <C>Authorization</C> header. Requests without a valid key return <C>401</C>.</P>
       <CodeBlock label="HTTP header" code={`Authorization: Bearer <000_LABS_API_KEY>`} />
       <H2>Environment variables</H2>
-      <P>Store your 000 Labs key as <C>000_LABS_API_KEY</C>. Since the name begins with digits, use <C>env</C> to pass it to your application:</P>
-      <CodeBlock label="shell" code={`env 000_LABS_API_KEY="<your 000 Labs API key>" python3 app.py`} />
+      <P>Store your connectioncode.xyz key as <C>000_LABS_API_KEY</C>. Since the name begins with digits, use <C>env</C> to pass it to your application:</P>
+      <CodeBlock label="shell" code={`env 000_LABS_API_KEY="<your connectioncode.xyz API key>" python3 app.py`} />
       <H2>Key options</H2>
       <Table head={["Option", "Effect when exceeded / not matched"]} rows={[
         ["Credit limit", <>Requests return <C>402</C> once the key's lifetime spend reaches its limit.</>],
@@ -262,7 +262,7 @@ function ChatCompletions() {
       <H2>Response</H2>
       <Fields fields={[
         { name: "id", type: "string", required: true, desc: "Unique identifier for the completion." },
-        { name: "model", type: "string", required: true, desc: "The 000 Labs model ID that served the request." },
+        { name: "model", type: "string", required: true, desc: "The connectioncode.xyz model ID that served the request." },
         { name: "choices", type: "array", required: true, desc: "Generated messages.", children: [
           { name: "message", type: "object", required: true, desc: <>The assistant message with <C>role</C> and <C>content</C> (and <C>tool_calls</C> when tools are used).</> },
           { name: "finish_reason", type: "string", required: true, desc: <><C>stop</C>, <C>length</C>, <C>tool_calls</C> or <C>content_filter</C>.</> },
@@ -381,7 +381,7 @@ function Errors() {
       <H3>500 Upstream timeout</H3><CodeBlock code={E500} />
       <H2>Retrying</H2>
       <P>Retry <C>429</C> and <C>5xx</C> with exponential backoff and jitter. The official SDKs retry twice by default; raise it with <C>max_retries</C>:</P>
-      <CodeBlock label="Python" code={`import os\nfrom openai import OpenAI\n\nclient = OpenAI(base_url="https://api.000labs.xyz/v1", api_key=os.environ.get("000_LABS_API_KEY"), max_retries=5)`} />
+      <CodeBlock label="Python" code={`import os\nfrom openai import OpenAI\n\nclient = OpenAI(base_url="${API_BASE_URL}", api_key=os.environ.get("000_LABS_API_KEY"), max_retries=5)`} />
     </>
   );
 }
@@ -418,7 +418,7 @@ function Cursor() {
         <>Click <b className="text-foreground">+ Add model</b> and enter a model ID such as <C>anthropic/claude-3.5-sonnet</C>.</>,
         <>Click <b className="text-foreground">Verify</b>, then choose the model in Chat or Composer.</>,
       ]} />
-      <Note>Tab autocomplete uses Cursor's own models; 000 Labs powers Chat, Composer and Cmd-K.</Note>
+      <Note>Tab autocomplete uses Cursor's own models; connectioncode.xyz powers Chat, Composer and Cmd-K.</Note>
     </>
   );
 }
@@ -426,8 +426,8 @@ function Continue() {
   const base = useApiBase();
   return (
     <>
-      <P>Save your key as the <C>000_LABS_API_KEY</C> secret in Continue, then add 000 Labs to <C>~/.continue/config.yaml</C>:</P>
-      <CodeBlock label="config.yaml" code={`models:\n  - name: Claude 3.5 Sonnet (000 Labs)\n    provider: openai\n    model: anthropic/claude-3.5-sonnet\n    apiBase: ${base}\n    apiKey: "\${{ secrets.000_LABS_API_KEY }}"\n    roles: [chat, edit, apply]\n  - name: Codestral (000 Labs)\n    provider: openai\n    model: mistralai/codestral\n    apiBase: ${base}\n    apiKey: "\${{ secrets.000_LABS_API_KEY }}"\n    roles: [autocomplete]`} />
+      <P>Save your key as the <C>000_LABS_API_KEY</C> secret in Continue, then add connectioncode.xyz to <C>~/.continue/config.yaml</C>:</P>
+      <CodeBlock label="config.yaml" code={`models:\n  - name: Claude 3.5 Sonnet (connectioncode.xyz)\n    provider: openai\n    model: anthropic/claude-3.5-sonnet\n    apiBase: ${base}\n    apiKey: "\${{ secrets.000_LABS_API_KEY }}"\n    roles: [chat, edit, apply]\n  - name: Codestral (connectioncode.xyz)\n    provider: openai\n    model: mistralai/codestral\n    apiBase: ${base}\n    apiKey: "\${{ secrets.000_LABS_API_KEY }}"\n    roles: [autocomplete]`} />
     </>
   );
 }
@@ -436,7 +436,7 @@ function LibreChat() {
   return (
     <>
       <P>Add a custom endpoint to <C>librechat.yaml</C> and set <C>000_LABS_API_KEY</C> in your <C>.env</C>:</P>
-      <CodeBlock label="librechat.yaml" code={`endpoints:\n  custom:\n    - name: "000 Labs"\n      apiKey: "\${000_LABS_API_KEY}"\n      baseURL: "${base}"\n      models:\n        default: ["anthropic/claude-3.5-sonnet", "${M}"]\n        fetch: true\n      titleConvo: true\n      titleModel: "${M}"`} />
+      <CodeBlock label="librechat.yaml" code={`endpoints:\n  custom:\n    - name: "connectioncode.xyz"\n      apiKey: "\${000_LABS_API_KEY}"\n      baseURL: "${base}"\n      models:\n        default: ["anthropic/claude-3.5-sonnet", "${M}"]\n        fetch: true\n      titleConvo: true\n      titleModel: "${M}"`} />
     </>
   );
 }
@@ -447,7 +447,7 @@ function OpenWebUI() {
       <Ol items={[
         <>Open <b className="text-foreground">Admin Panel → Settings → Connections</b>.</>,
         <>Under <b className="text-foreground">OpenAI API</b>, click <b className="text-foreground">+</b>, set the URL to <C>{base}</C> and paste the value of your <C>000_LABS_API_KEY</C>.</>,
-        <>Save — every 000 Labs model appears in the model picker.</>,
+        <>Save — every connectioncode.xyz model appears in the model picker.</>,
       ]} />
       <P>Or with Docker:</P>
       <CodeBlock label="shell" code={`docker run -d -p 3000:8080 \\\n  -e OPENAI_API_BASE_URL="${base}" \\\n  -e OPENAI_API_KEY="$(printenv 000_LABS_API_KEY)" \\\n  ghcr.io/open-webui/open-webui:main`} />
@@ -476,7 +476,7 @@ function OtherClients() {
   const base = useApiBase();
   return (
     <>
-      <P>Any tool that lets you set a custom OpenAI base URL works with 000 Labs — Aider, Zed, Raycast, Jan, Chatbox, TypingMind, n8n and more. Use:</P>
+      <P>Any tool that lets you set a custom OpenAI base URL works with connectioncode.xyz — Aider, Zed, Raycast, Jan, Chatbox, TypingMind, n8n and more. Use:</P>
       <Table head={["Setting", "Value"]} rows={[
         ["Provider", "OpenAI / OpenAI-compatible"],
         ["Base URL", <C>{base}</C>],
@@ -484,7 +484,7 @@ function OtherClients() {
         ["Model", <>Any ID from <Link to="/models" className="text-brand hover:underline">/models</Link></>],
       ]} />
       <H2>Ollama-style clients</H2>
-      <P>000 Labs speaks the OpenAI protocol, not Ollama's native <C>/api/chat</C>. Most Ollama clients also support an "OpenAI-compatible" provider — choose that and use the values above.</P>
+      <P>connectioncode.xyz speaks the OpenAI protocol, not Ollama's native <C>/api/chat</C>. Most Ollama clients also support an "OpenAI-compatible" provider — choose that and use the values above.</P>
       <CodeBlock label="Aider" code={`export OPENAI_API_BASE="${base}"\nexport OPENAI_API_KEY="$(printenv 000_LABS_API_KEY)"\naider --model openai/anthropic/claude-3.5-sonnet`} />
     </>
   );

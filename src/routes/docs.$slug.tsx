@@ -13,8 +13,8 @@ export const Route = createFileRoute("/docs/$slug")({
     return page;
   },
   head: ({ loaderData }) => {
-    const title = loaderData ? `${loaderData.method ? `${loaderData.method} ` : ""}${loaderData.title} — 000 Labs Docs` : "Docs — 000 Labs";
-    const description = loaderData?.description ?? "000 Labs API documentation.";
+    const title = loaderData ? `${loaderData.method ? `${loaderData.method} ` : ""}${loaderData.title} — connectioncode.xyz Docs` : "Docs — connectioncode.xyz";
+    const description = loaderData?.description ?? "connectioncode.xyz API documentation.";
     return {
       meta: [
         { title },

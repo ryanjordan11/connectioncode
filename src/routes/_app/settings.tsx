@@ -61,7 +61,7 @@ function Settings() {
   return (
     <div className="max-w-4xl">
       <PageHeader title="Settings" description="Manage your account." action={<Button size="sm" onClick={save}>Save changes</Button>} />
-      <Section title="Profile" desc="How you appear in 000 Labs.">
+      <Section title="Profile" desc="How you appear in connectioncode.xyz.">
         <div className="space-y-2"><Label>Email</Label><Input value={user?.email ?? ""} disabled /></div>
         <div className="space-y-2"><Label>Display name</Label><Input value={s.display_name} onChange={(e) => setS({ ...s, display_name: e.target.value })} /></div>
         <div className="space-y-2"><Label>Company</Label><Input value={s.company} onChange={(e) => setS({ ...s, company: e.target.value })} /></div>

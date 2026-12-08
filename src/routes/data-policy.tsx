@@ -4,10 +4,10 @@ import { SimpleStaticPage } from "@/components/SimpleStaticPage";
 export const Route = createFileRoute("/data-policy")({
   head: () => ({
     meta: [
-      { title: "Data Policy — 000 Labs" },
+      { title: "Data Policy — connectioncode.xyz" },
       {
         name: "description",
-        content: "Data Policy for the 000 Labs API Gateway at 000labs.xyz.",
+        content: "Data Policy for the connectioncode.xyz API Gateway at https://connectioncode.xyz.",
       },
     ],
   }),
@@ -25,11 +25,11 @@ function DataPolicyPage() {
     <SimpleStaticPage title="Data Policy">
       <p style={p}>
         <strong style={{ color: "#fff" }}>Website:</strong>{" "}
-        <a href="https://000labs.xyz" style={{ color: "#fff" }}>
-          https://000labs.xyz
+        <a href="https://connectioncode.xyz" style={{ color: "#fff" }}>
+          https://connectioncode.xyz
         </a>
         <br />
-        <strong style={{ color: "#fff" }}>Service:</strong> 000 Labs API Gateway
+        <strong style={{ color: "#fff" }}>Service:</strong> connectioncode.xyz API Gateway
         <br />
         <strong style={{ color: "#fff" }}>Contact:</strong>{" "}
         <a href="mailto:admin@000labs.xyz" style={{ color: "#fff" }}>
@@ -233,8 +233,8 @@ function DataPolicyPage() {
           <strong style={{ color: "#fff" }}>000 Labs</strong>
           <br />
           Website:{" "}
-          <a href="https://000labs.xyz" style={{ color: "#fff" }}>
-            https://000labs.xyz
+          <a href="https://connectioncode.xyz" style={{ color: "#fff" }}>
+            https://connectioncode.xyz
           </a>
           <br />
           Email:{" "}

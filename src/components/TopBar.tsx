@@ -80,18 +80,13 @@ export function TopBar() {
           display: flex;
           align-items: center;
           gap: calc(var(--u) * 7);
-          font-size: calc(var(--u) * 22);
+          font-size: calc(var(--u) * 19);
           font-weight: 500;
-          letter-spacing: 0.12em;
+          letter-spacing: 0.03em;
           white-space: nowrap;
           color: #ffffff;
         }
 
-        .brand svg {
-          width: calc(var(--u) * 23);
-          height: calc(var(--u) * 17);
-          fill: #fff;
-        }
 
         .nav {
           margin-left: auto;
@@ -662,14 +657,8 @@ export function TopBar() {
 
       {/* Header Bar */}
       <header className="bar">
-        <Link className="brand" to="/">
-          <svg viewBox="0 0 23 17" aria-hidden="true">
-            <path d="M8.15 0.9 L4.55 0.9 L0.5 9.3 L4.1 9.3 Z" />
-            <path d="M17.0 0 L13.4 0 L6.15 16.4 L9.75 16.4 Z" />
-            <path d="M22.9 0 L19.3 0 L15.0 7.6 L18.6 7.6 Z" />
-            <path d="M22.6 6.9 L19.0 6.9 L14.05 16.4 L17.65 16.4 Z" />
-          </svg>
-          <span>000labs.XYZ</span>
+        <Link className="brand" to="/" aria-label="connectioncode.xyz home">
+          <span>connectioncode.xyz</span>
         </Link>
 
         <nav className={`nav ${isNavOpen ? "open" : ""}`}>

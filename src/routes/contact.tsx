@@ -4,8 +4,8 @@ import { SimpleStaticPage } from "@/components/SimpleStaticPage";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — 000 Labs" },
-      { name: "description", content: "Contact 000 Labs." },
+      { title: "Contact — connectioncode.xyz" },
+      { name: "description", content: "Contact connectioncode.xyz." },
     ],
   }),
   component: ContactPage,

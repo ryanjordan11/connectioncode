@@ -4,13 +4,13 @@ import { AppTopBar } from "@/components/AppTopBar";
 export const Route = createFileRoute("/white-label")({
   head: () => ({
     meta: [
-      { title: "White Label AI Provider — 000 Labs" },
+      { title: "White Label AI Provider — connectioncode.xyz" },
       {
         name: "description",
         content:
           "Stop renting AI. Own the lab — we clone our white-label AI gateway, connect your Stripe, and hand you the keys for $59.",
       },
-      { property: "og:title", content: "White Label AI Provider — 000 Labs" },
+      { property: "og:title", content: "White Label AI Provider — connectioncode.xyz" },
       {
         property: "og:description",
         content: "Stop renting AI. Own the lab — we clone our white-label AI gateway, connect your Stripe, and hand you the keys for $59.",

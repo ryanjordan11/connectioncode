@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 
 const STORAGE_KEY = "000labs.intro.seen";
 
@@ -7,7 +7,6 @@ export function VideoIntro({ onComplete }: { onComplete: () => void }) {
   const [titleReady, setTitleReady] = useState(false);
   const [showEnter, setShowEnter] = useState(false);
   const [exiting, setExiting] = useState(false);
-  const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
     const frame = requestAnimationFrame(() => setMounted(true));
@@ -68,17 +67,7 @@ export function VideoIntro({ onComplete }: { onComplete: () => void }) {
         exiting ? "zero-labs-exiting" : ""
       } ${titleReady ? "zero-labs-title-ready" : ""} zero-labs-intro-started`}
     >
-      <video
-        ref={videoRef}
-        className="zero-labs-video zero-labs-video-primary"
-        src="/000labs-hero.mp4"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="auto"
-        aria-label="000labs hero video"
-      />
+      <div className="zero-labs-video zero-labs-video-primary" aria-hidden="true" />
       <div
         className={`zero-labs-title ${titleReady ? "zero-labs-title-visible" : ""}`}
         aria-hidden={showEnter}
@@ -88,14 +77,14 @@ export function VideoIntro({ onComplete }: { onComplete: () => void }) {
             <span className="zero-labs-kicker-line" />
             INDEPENDENT INTELLIGENCE INFRASTRUCTURE
           </div>
-          <h1 aria-label="000 labs.xyz">
-            {["0", "0", "0", " ", "l", "a", "b", "s", ".", "x", "y", "z"].map((character, index) => (
+          <h1 aria-label="connectioncode.xyz">
+            {Array.from("connectioncode.xyz").map((character, index) => (
               <span
-                className={`zero-labs-letter ${character === "." ? "zero-labs-accent" : ""}`}
+                className="zero-labs-letter"
                 style={{ "--letter-index": index } as CSSProperties}
                 key={`${character}-${index}`}
               >
-                {character}
+                {character === " " ? "\u00a0" : character}
               </span>
             ))}
           </h1>
@@ -149,6 +138,7 @@ export function VideoIntro({ onComplete }: { onComplete: () => void }) {
         .zero-labs-video-primary {
           z-index: 1;
           opacity: 1;
+          background: radial-gradient(ellipse at 50% 40%, #18241b, #050805 65%, #000);
         }
 
         .zero-labs-title {
@@ -170,7 +160,7 @@ export function VideoIntro({ onComplete }: { onComplete: () => void }) {
         .zero-labs-title h1 {
           margin: 1.5rem 0 1.25rem;
           font-family: Arial, Helvetica, sans-serif;
-          font-size: clamp(4.2rem, 14vw, 13rem);
+          font-size: clamp(1.5rem, 7vw, 7rem);
           font-weight: 700;
           letter-spacing: -0.09em;
           line-height: 1;

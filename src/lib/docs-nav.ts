@@ -5,8 +5,8 @@ export const DOC_SECTIONS: DocSection[] = [
   {
     title: "Overview",
     pages: [
-      { slug: "quickstart", title: "Quickstart", description: "Make your first 000 Labs API request in five minutes." },
-      { slug: "authentication", title: "Authentication", description: "Authenticate requests with your 000 Labs API key." },
+      { slug: "quickstart", title: "Quickstart", description: "Make your first connectioncode.xyz API request in five minutes." },
+      { slug: "authentication", title: "Authentication", description: "Authenticate requests with your connectioncode.xyz API key." },
       { slug: "base-urls", title: "Base URLs", description: "The OpenAI-compatible base URL and available endpoints." },
     ],
   },
@@ -29,12 +29,12 @@ export const DOC_SECTIONS: DocSection[] = [
   {
     title: "Integrations",
     pages: [
-      { slug: "cursor", title: "Cursor", description: "Use 000 Labs models inside the Cursor IDE." },
+      { slug: "cursor", title: "Cursor", description: "Use connectioncode.xyz models inside the Cursor IDE." },
       { slug: "continue", title: "Continue.dev", description: "Configure Continue in VS Code or JetBrains." },
-      { slug: "librechat", title: "LibreChat", description: "Add 000 Labs as a custom endpoint in LibreChat." },
-      { slug: "open-webui", title: "Open WebUI", description: "Connect Open WebUI to 000 Labs." },
-      { slug: "langchain", title: "LangChain", description: "Use 000 Labs with LangChain in Python and JS." },
-      { slug: "llamaindex", title: "LlamaIndex", description: "Use 000 Labs as an OpenAI-like LLM in LlamaIndex." },
+      { slug: "librechat", title: "LibreChat", description: "Add connectioncode.xyz as a custom endpoint in LibreChat." },
+      { slug: "open-webui", title: "Open WebUI", description: "Connect Open WebUI to connectioncode.xyz." },
+      { slug: "langchain", title: "LangChain", description: "Use connectioncode.xyz with LangChain in Python and JS." },
+      { slug: "llamaindex", title: "LlamaIndex", description: "Use connectioncode.xyz as an OpenAI-like LLM in LlamaIndex." },
       { slug: "openai-compatible-clients", title: "Other OpenAI-compatible clients", description: "Any tool with a custom OpenAI base URL, including Ollama-style clients." },
     ],
   },
@@ -43,9 +43,9 @@ export const DOC_SECTIONS: DocSection[] = [
     pages: [
       { slug: "python", title: "Python", description: "The official OpenAI Python SDK with a custom base_url." },
       { slug: "typescript", title: "Node.js / TypeScript", description: "The official OpenAI Node SDK with a custom baseURL." },
-      { slug: "go", title: "Go", description: "Use the openai-go SDK with 000 Labs." },
-      { slug: "rust", title: "Rust", description: "Use async-openai with 000 Labs." },
-      { slug: "curl", title: "cURL", description: "Call 000 Labs from the command line." },
+      { slug: "go", title: "Go", description: "Use the openai-go SDK with connectioncode.xyz." },
+      { slug: "rust", title: "Rust", description: "Use async-openai with connectioncode.xyz." },
+      { slug: "curl", title: "cURL", description: "Call connectioncode.xyz from the command line." },
     ],
   },
 ];

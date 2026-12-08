@@ -19,7 +19,7 @@ export const Route = createFileRoute("/api/billing/checkout")({
           const session = await getStripe().checkout.sessions.create({
             mode: "payment",
             currency: "usd",
-            line_items: [{ price_data: { currency: "usd", product_data: { name: "000 Labs credits" }, unit_amount: cents }, quantity: 1 }],
+            line_items: [{ price_data: { currency: "usd", product_data: { name: "connectioncode.xyz credits" }, unit_amount: cents }, quantity: 1 }],
             client_reference_id: data.user.id,
             metadata: { user_id: data.user.id, purpose: "wallet_topup" },
             success_url: `${SITE_URL}/credits?checkout=success`,

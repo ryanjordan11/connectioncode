@@ -32,7 +32,7 @@ export function SiteFooter() {
           text-align: center;
           font-family: "JetBrains Mono", system-ui, -apple-system, sans-serif;
           font-weight: 700;
-          font-size: 22vw;
+          font-size: 8vw;
           line-height: 0.78;
           letter-spacing: -0.04em;
           user-select: none;
@@ -58,19 +58,14 @@ export function SiteFooter() {
           display: flex;
           align-items: center;
           gap: calc(var(--u) * 5);
-          font-size: calc(var(--u) * 23);
+          font-size: calc(var(--u) * 19);
           font-family: "JetBrains Mono", system-ui, -apple-system, sans-serif;
           font-weight: 500;
-          letter-spacing: 0.12em;
+          letter-spacing: 0.03em;
           white-space: nowrap;
           color: #ffffff;
         }
 
-        .site-footer .brand svg {
-          width: calc(var(--u) * 23);
-          height: calc(var(--u) * 17);
-          fill: #fff;
-        }
 
         .site-footer a {
           text-decoration: none;
@@ -101,18 +96,8 @@ export function SiteFooter() {
       >
         <div className="tools-grid">
           <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
-            <Link className="brand" to="/" style={{ position: "static", transform: "none" }}>
-              <svg
-                viewBox="0 0 23 17"
-                aria-hidden="true"
-                style={{ width: "calc(var(--u) * 23)", height: "calc(var(--u) * 17)" }}
-              >
-                <path d="M8.15 0.9 L4.55 0.9 L0.5 9.3 L4.1 9.3 Z" />
-                <path d="M17.0 0 L13.4 0 L6.15 16.4 L9.75 16.4 Z" />
-                <path d="M22.9 0 L19.3 0 L15.0 7.6 L18.6 7.6 Z" />
-                <path d="M22.6 6.9 L19.0 6.9 L14.05 16.4 L17.65 16.4 Z" />
-              </svg>
-              <span>000labs.XYZ</span>
+            <Link className="brand" to="/" aria-label="connectioncode.xyz home" style={{ position: "static", transform: "none" }}>
+              <span>connectioncode.xyz</span>
             </Link>
             <p style={{ color: "var(--sub)" }}>One API, one balance, 1,000+ models.</p>
           </div>
@@ -169,7 +154,7 @@ export function SiteFooter() {
           </nav>
         </div>
         <div className="wordmark" aria-hidden="true">
-          000labs
+          connectioncode.xyz
         </div>
       </footer>
     </>

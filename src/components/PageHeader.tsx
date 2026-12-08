@@ -15,9 +15,9 @@ export function PageHeader({ title, description, action }: { title: string; desc
 export function meta(title: string, description: string) {
   return {
     meta: [
-      { title: `${title} — 000 Labs` },
+      { title: `${title} — connectioncode.xyz` },
       { name: "description", content: description },
-      { property: "og:title", content: `${title} — 000 Labs` },
+      { property: "og:title", content: `${title} — connectioncode.xyz` },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

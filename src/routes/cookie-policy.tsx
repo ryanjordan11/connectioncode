@@ -4,10 +4,10 @@ import { SimpleStaticPage } from "@/components/SimpleStaticPage";
 export const Route = createFileRoute("/cookie-policy")({
   head: () => ({
     meta: [
-      { title: "Cookie Policy — 000 Labs" },
+      { title: "Cookie Policy — connectioncode.xyz" },
       {
         name: "description",
-        content: "Cookie Policy for the 000 Labs API Gateway at 000labs.xyz.",
+        content: "Cookie Policy for the connectioncode.xyz API Gateway at https://connectioncode.xyz.",
       },
     ],
   }),
@@ -26,11 +26,11 @@ function CookiePolicyPage() {
     <SimpleStaticPage title="Cookie Policy">
       <p style={p}>
         <strong style={{ color: "#fff" }}>Website:</strong>{" "}
-        <a href="https://000labs.xyz" style={{ color: "#fff" }}>
-          https://000labs.xyz
+        <a href="https://connectioncode.xyz" style={{ color: "#fff" }}>
+          https://connectioncode.xyz
         </a>
         <br />
-        <strong style={{ color: "#fff" }}>Service:</strong> 000 Labs API Gateway
+        <strong style={{ color: "#fff" }}>Service:</strong> connectioncode.xyz API Gateway
         <br />
         <strong style={{ color: "#fff" }}>Contact:</strong>{" "}
         <a href="mailto:admin@000labs.xyz" style={{ color: "#fff" }}>
@@ -45,7 +45,7 @@ function CookiePolicyPage() {
         <p style={p}>
           This Cookie Policy explains how 000 Labs (&quot;we&quot;, &quot;us&quot;, &quot;our&quot; or
           the &quot;Provider&quot;) uses cookies and similar technologies when you visit or use
-          000labs.xyz and its associated services (the &quot;Platform&quot;).
+          https://connectioncode.xyz and its associated services (the &quot;Platform&quot;).
         </p>
         <p style={p}>
           This Policy describes the types of cookies that may be used, why they are used and how you
@@ -205,8 +205,8 @@ function CookiePolicyPage() {
           <strong style={{ color: "#fff" }}>000 Labs</strong>
           <br />
           Website:{" "}
-          <a href="https://000labs.xyz" style={{ color: "#fff" }}>
-            https://000labs.xyz
+          <a href="https://connectioncode.xyz" style={{ color: "#fff" }}>
+            https://connectioncode.xyz
           </a>
           <br />
           Email:{" "}

@@ -12,10 +12,10 @@ import { Logo } from "@/components/Logo";
 export const Route = createFileRoute("/auth")({
   head: () => ({
     meta: [
-      { title: "Sign in — 000 Labs" },
-      { name: "description", content: "Sign in to manage your 000 Labs AI gateway." },
-      { property: "og:title", content: "Sign in — 000 Labs" },
-      { property: "og:description", content: "Sign in to manage your 000 Labs AI gateway." },
+      { title: "Sign in — connectioncode.xyz" },
+      { name: "description", content: "Sign in to manage your connectioncode.xyz AI gateway." },
+      { property: "og:title", content: "Sign in — connectioncode.xyz" },
+      { property: "og:description", content: "Sign in to manage your connectioncode.xyz AI gateway." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],

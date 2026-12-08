@@ -4,13 +4,13 @@ import { AppTopBar } from "@/components/AppTopBar";
 export const Route = createFileRoute("/free-models")({
   head: () => ({
     meta: [
-      { title: "Free AI Models — 000 Labs" },
+      { title: "Free AI Models — connectioncode.xyz" },
       {
         name: "description",
         content:
           "Access 100+ free AI models through one OpenAI-compatible API. Chat, coding, image, video, audio and more at zero cost.",
       },
-      { property: "og:title", content: "Free AI Models — 000 Labs" },
+      { property: "og:title", content: "Free AI Models — connectioncode.xyz" },
       {
         property: "og:description",
         content: "100+ free AI models through one API. No cost to try.",

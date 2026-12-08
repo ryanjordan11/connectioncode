@@ -13,7 +13,7 @@ import { isExpired } from "@/lib/key-rules";
 import { KeyOptionsForm, blankKeyOptions, optionsToRow, rowToOptions, type KeyOptions } from "@/components/KeyOptionsForm";
 
 export const Route = createFileRoute("/_app/keys")({
-  head: () => meta("API Keys", "Create and manage your 000 Labs API keys."),
+  head: () => meta("API Keys", "Create and manage your connectioncode.xyz API keys."),
   component: Keys,
 });
 

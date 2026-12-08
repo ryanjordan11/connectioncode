@@ -187,13 +187,13 @@ export const Route = createFileRoute("/")({
   loader: () => getCatalog(),
   head: () => ({
     meta: [
-      { title: "000 Labs — One AI Gateway" },
+      { title: "connectioncode.xyz — One AI Gateway" },
       {
         name: "description",
         content:
           "One OpenAI-compatible API for 1,000+ models. Buy credits once and use chat, coding, image, video, and audio from a single balance.",
       },
-      { property: "og:title", content: "000 Labs — One AI Gateway" },
+      { property: "og:title", content: "connectioncode.xyz — One AI Gateway" },
       {
         property: "og:description",
         content:

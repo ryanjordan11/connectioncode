@@ -4,10 +4,10 @@ import { SimpleStaticPage } from "@/components/SimpleStaticPage";
 export const Route = createFileRoute("/privacy")({
   head: () => ({
     meta: [
-      { title: "Privacy Policy — 000 Labs" },
+      { title: "Privacy Policy — connectioncode.xyz" },
       {
         name: "description",
-        content: "Privacy Policy for the 000 Labs API Gateway at 000labs.xyz.",
+        content: "Privacy Policy for the connectioncode.xyz API Gateway at https://connectioncode.xyz.",
       },
     ],
   }),
@@ -26,11 +26,11 @@ function PrivacyPage() {
     <SimpleStaticPage title="Privacy Policy">
       <p style={p}>
         <strong style={{ color: "#fff" }}>Website:</strong>{" "}
-        <a href="https://000labs.xyz" style={{ color: "#fff" }}>
-          https://000labs.xyz
+        <a href="https://connectioncode.xyz" style={{ color: "#fff" }}>
+          https://connectioncode.xyz
         </a>
         <br />
-        <strong style={{ color: "#fff" }}>Service:</strong> 000 Labs API Gateway
+        <strong style={{ color: "#fff" }}>Service:</strong> connectioncode.xyz API Gateway
         <br />
         <strong style={{ color: "#fff" }}>Contact:</strong>{" "}
         <a href="mailto:admin@000labs.xyz" style={{ color: "#fff" }}>
@@ -45,7 +45,7 @@ function PrivacyPage() {
         <p style={p}>
           This Privacy Policy explains how 000 Labs (&quot;we&quot;, &quot;us&quot;, &quot;our&quot; or
           the &quot;Provider&quot;) collects, uses, stores, discloses and protects personal
-          information when you access or use 000labs.xyz, its API gateway, applications and
+          information when you access or use https://connectioncode.xyz, its API gateway, applications and
           associated services (collectively, the &quot;Platform&quot;).
         </p>
         <p style={p}>
@@ -371,8 +371,8 @@ function PrivacyPage() {
           <strong style={{ color: "#fff" }}>000 Labs</strong>
           <br />
           Website:{" "}
-          <a href="https://000labs.xyz" style={{ color: "#fff" }}>
-            https://000labs.xyz
+          <a href="https://connectioncode.xyz" style={{ color: "#fff" }}>
+            https://connectioncode.xyz
           </a>
           <br />
           Email:{" "}

@@ -25,7 +25,7 @@ function authorsFromModels(models: CatalogModel[]): Author[] {
 
 function AuthorLogo({ author }: { author: Author }) {
   if (/^000\s*labs$/i.test(author.name)) {
-    return <img className="authors-logo" src="/000labs-logoi.png" alt={`${author.name} logo`} />;
+    return <span className="authors-logo" aria-hidden="true">CC</span>;
   }
   return (
     <span className="authors-logo-wrap">
@@ -42,7 +42,7 @@ function AuthorCard({ author, featured = false }: { author: Author; featured?: b
       search={{ author: author.name }}
     >
       <AuthorLogo author={author} />
-      <span className="author-name">{author.name}</span>
+      <span className="author-name">{/^000\s*labs$/i.test(author.name) ? "connectioncode.xyz" : author.name}</span>
       <span className="author-count">
         {author.count} {author.count === 1 ? "model" : "models"}
       </span>
@@ -57,10 +57,10 @@ export const Route = createFileRoute("/authors")({
   loader: () => getCatalog(),
   head: () => ({
     meta: [
-      { title: "Model Providers — 000 Labs" },
+      { title: "Model Providers — connectioncode.xyz" },
       {
         name: "description",
-        content: "Explore the companies and labs behind the models available through 000 Labs.",
+        content: "Explore the companies and labs behind the models available through connectioncode.xyz.",
       },
     ],
   }),

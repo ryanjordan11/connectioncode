@@ -4,10 +4,10 @@ import { SimpleStaticPage } from "@/components/SimpleStaticPage";
 export const Route = createFileRoute("/terms")({
   head: () => ({
     meta: [
-      { title: "Terms of Service — 000 Labs" },
+      { title: "Terms of Service — connectioncode.xyz" },
       {
         name: "description",
-        content: "Terms of Service for the 000 Labs API Gateway at 000labs.xyz.",
+        content: "Terms of Service for the connectioncode.xyz API Gateway at https://connectioncode.xyz.",
       },
     ],
   }),
@@ -26,11 +26,11 @@ function TermsPage() {
     <SimpleStaticPage title="Terms of Service">
       <p style={p}>
         <strong style={{ color: "#fff" }}>Website:</strong>{" "}
-        <a href="https://000labs.xyz" style={{ color: "#fff" }}>
-          https://000labs.xyz
+        <a href="https://connectioncode.xyz" style={{ color: "#fff" }}>
+          https://connectioncode.xyz
         </a>
         <br />
-        <strong style={{ color: "#fff" }}>Service:</strong> 000 Labs API Gateway
+        <strong style={{ color: "#fff" }}>Service:</strong> connectioncode.xyz API Gateway
         <br />
         <strong style={{ color: "#fff" }}>Contact:</strong>{" "}
         <a href="mailto:admin@000labs.xyz" style={{ color: "#fff" }}>
@@ -43,7 +43,7 @@ function TermsPage() {
       <section style={section}>
         <h2 style={h2}>1. Introduction and Acceptance</h2>
         <p style={p}>
-          These Terms of Service (&quot;Terms&quot;) govern your access to and use of 000labs.xyz, its
+          These Terms of Service (&quot;Terms&quot;) govern your access to and use of https://connectioncode.xyz, its
           API gateway, associated applications, tools, documentation and related services
           (collectively, the &quot;Platform&quot;).
         </p>
@@ -437,8 +437,8 @@ function TermsPage() {
           <strong style={{ color: "#fff" }}>000 Labs</strong>
           <br />
           Website:{" "}
-          <a href="https://000labs.xyz" style={{ color: "#fff" }}>
-            https://000labs.xyz
+          <a href="https://connectioncode.xyz" style={{ color: "#fff" }}>
+            https://connectioncode.xyz
           </a>
           <br />
           Email:{" "}

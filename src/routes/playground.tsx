@@ -24,12 +24,12 @@ export const Route = createFileRoute("/playground")({
   loader: () => getCatalog(),
   head: () => ({
     meta: [
-      { title: "Playground — 000 Labs" },
+      { title: "Playground — connectioncode.xyz" },
       {
         name: "description",
-        content: "Chat with and compare 000 Labs models side by side in your browser.",
+        content: "Chat with and compare connectioncode.xyz models side by side in your browser.",
       },
-      { property: "og:title", content: "Playground — 000 Labs" },
+      { property: "og:title", content: "Playground — connectioncode.xyz" },
       {
         property: "og:description",
         content: "Chat with and compare models side by side in your browser.",

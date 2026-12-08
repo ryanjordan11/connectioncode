@@ -10,8 +10,8 @@ export function AppTopBar() {
     <>
       {/* Header Bar */}
       <header className="bar">
-        <Link className="brand" to="/">
-          <img src="/000labs-logoi.png" alt="000 Labs" className="brand-logo" />
+        <Link className="brand" to="/" aria-label="connectioncode.xyz home">
+          <span>connectioncode.xyz</span>
         </Link>
 
         <nav className={`nav ${isNavOpen ? "open" : ""}`}>
